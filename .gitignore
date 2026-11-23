@@ -20,7 +20,12 @@ output/
 
 # Local tooling and internal notes stay out of the published repo.
 .claude/
+.agents/
 .impeccable/
 docs/
 PRODUCT.md
 DESIGN.md
+
+# Local design material and code-graph output.
+letters-png/
+graphify-out/
