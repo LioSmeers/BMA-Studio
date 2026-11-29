@@ -21,7 +21,7 @@
   const FAQ = [
     ['Waarom staat er "vanaf"?', 'De One-page kost altijd €495. Bij de andere pakketten hangt de prijs af van wat je nodig hebt. Na een kort gesprek krijg je een vaste prijs, zodat je vooraf weet waar je aan toe bent.'],
     ['Wat doet de assistent op mijn website?', 'Hij beantwoordt vragen van bezoekers met de info van je site: wat je doet, waar je werkt en hoe ze je bereiken. Weet hij iets niet, dan stuurt hij door naar jou. Hij zit in het onderhoud van elke website (€20 per maand) en beantwoordt tot 100 gesprekken per maand bij de One-page, 300 bij Website en 500 bij Website+. Stop je met onderhoud, dan stopt ook de assistent.'],
-    ['Wanneer betaal ik?', 'De helft bij de start. De rest betaal je pas als je site of app online staat.'],
+    ['Wanneer betaal ik?', 'Voor een website betaal je pas als hij klaar is en online staat. Vooraf betaal je niets. Bij een app betaal je de helft bij de start en de rest als hij online staat.'],
     ['Hoe werkt jaarlijks betalen?', 'Je betaalt één keer per jaar voor 12 maanden, maar slechts 10 maandbedragen: 2 maanden zijn gratis. De getoonde maandkost is het jaartotaal gedeeld door 12, afgerond op 2 decimalen. Bijvoorbeeld: €20 per maand wordt €200 per jaar, gemiddeld €16,67 per maand. Het jaartotaal is het bedrag dat je betaalt; de eenmalige opstartprijs staat hier los van.'],
     ['Wat zit er in onderhoud?', 'Hosting, updates, back-ups en kleine aanpassingen. Bij een website kost onderhoud €20 per maand en zit je AI-assistent erin. Voor websites en apps is onderhoud optioneel. Bij een website zitten de eerste 3 maanden onderhoud in de prijs; daarna kies je zelf of je verdergaat. Een AI-assistent heeft altijd een abonnement, omdat elk gesprek AI-gebruik kost. Je betaalt per maand of per jaar; per jaar krijg je 2 maanden gratis.'],
     ['Hoe werkt de voicemail-assistent?', 'Kan je de telefoon niet opnemen, dan neemt de assistent op. Hij beantwoordt eenvoudige vragen met jouw informatie en noteert naam, nummer en vraag. Jij krijgt meteen een samenvatting per mail en belt terug wanneer het past.'],
@@ -96,7 +96,7 @@
     $('pk-intro').textContent = d.intro;
     $('pk-grid').innerHTML = d.packages.map((p, i) => card(p, d, i)).join('');
     $('pk-note').textContent = 'Alle prijzen incl. btw. '
-      + (d.careRequired ? 'Een AI-assistent heeft altijd een abonnement voor het AI-gebruik. ' : 'Onderhoud is optioneel. De helft betaal je pas als alles online staat. ')
+      + (d.careRequired ? 'Een AI-assistent heeft altijd een abonnement voor het AI-gebruik. ' : state.svc === 'Websites' ? 'Onderhoud is optioneel. Je betaalt pas als je website online staat. ' : 'Onderhoud is optioneel. De helft betaal je pas als alles online staat. ')
       + (state.yearly
         ? 'Bij jaarbetaling krijg je 2 maanden gratis. De maandkost is een afgerond gemiddelde; je betaalt het vermelde jaartotaal in één keer. De opstartprijs is eenmalig.'
         : 'Bij jaarbetaling krijg je 2 maanden gratis.');

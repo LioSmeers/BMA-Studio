@@ -24,7 +24,7 @@ Websites:
 - Website: vanaf €695 eenmalig (aanbevolen pakket). Tot 5 pagina's, AI-assistent bij onderhoud, realisaties of portfolio, contactformulier en lokale SEO. Optioneel onderhoud: €20 per maand of €200 per jaar, AI-assistent inbegrepen.
 - Website+: vanaf €1.495 eenmalig. Tot 12 pagina's, AI-assistent bij onderhoud, zelf nieuws of realisaties toevoegen, meertalig NL/FR en lokale SEO. Optioneel onderhoud: €20 per maand of €200 per jaar, AI-assistent inbegrepen.
 Onderhoud voor websites en apps omvat hosting, updates, back-ups en kleine aanpassingen. Zonder onderhoud wordt het project opgeleverd en regelt de klant hosting en updates zelf. Bij een website zitten de eerste 3 maanden onderhoud in de prijs; daarna kiest de klant zelf of hij verdergaat. AI-assistent bij websites: zit in het onderhoud van elke website (€20 per maand); zonder onderhoud geen assistent. Hij beantwoordt bezoekersvragen met de info van de site, tot 100 gesprekken per maand bij One-page, 300 bij Website en 500 bij Website+, en werkt alleen zolang het onderhoud loopt.
-Betaling: de helft bij de start, de rest pas als de site of app online staat.
+Betaling: een website betaalt de klant volledig pas als hij klaar is en online staat, vooraf niets. Bij een app: de helft bij de start, de rest als hij online staat.
 Bij betaling per jaar betaal je 10 maandbedragen voor 12 maanden: 2 maanden gratis. Dit voordeel geldt voor de terugkerende onderhouds- of abonnementskosten, niet voor de eenmalige opstartprijs.
 Er zijn geen gepubliceerde afspraken over een gratis domein, specifieke wijzigingsaantallen, revisierondes, minimumlooptijd, opzegtermijn of uurtarief. Doe daarover geen toezeggingen.
 
