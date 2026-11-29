@@ -1,0 +1,60 @@
+:root {
+  --pl-bg: #0e0e0e;
+  --pl-logo: #e5483b;
+  --pl-ease: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.preloader {
+  display: none;
+}
+
+html.is-preloading {
+  overflow: hidden;
+}
+
+html.is-preloading .preloader {
+  display: block;
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  pointer-events: none;
+}
+
+html.is-preloading .brand-logo-header {
+  opacity: 0;
+}
+
+html.is-preloading .hero-in {
+  animation-play-state: paused;
+}
+
+.preloader-bg {
+  position: absolute;
+  inset: 0;
+  background: var(--pl-bg);
+}
+
+.preloader-logo {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: min(62vw, 520px);
+  aspect-ratio: 833 / 161;
+  background: var(--pl-logo);
+  -webkit-mask: url("/public/logo-bma.svg?v=20261129-wordmark") center / contain no-repeat;
+  mask: url("/public/logo-bma.svg?v=20261129-wordmark") center / contain no-repeat;
+  transform: translate(-50%, -50%);
+  transform-origin: 0 0;
+  clip-path: inset(0 0 100% 0);
+  will-change: transform, clip-path;
+}
+
+.preloader-count {
+  position: absolute;
+  right: clamp(1rem, 3vw, 2rem);
+  bottom: clamp(1rem, 3vw, 1.5rem);
+  color: var(--pl-logo);
+  font: 500 0.95rem/1 Manrope, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.75;
+}
