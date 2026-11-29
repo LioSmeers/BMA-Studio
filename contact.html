@@ -134,7 +134,7 @@
 </script>
       <link rel="stylesheet" href="./interactions.css?v=20261028-refined" />
       <link rel="stylesheet" href="/theo.css?v=20261117-john5" />
-    <link rel="stylesheet" href="./studio-pages.css?v=20261022-john-edge3" />
+    <link rel="stylesheet" href="./studio-pages.css?v=20261129-quickform" />
     <link rel="stylesheet" href="/mobile-refinements.css?v=20261022-compact" />
   <link rel="stylesheet" href="/conversion.css?v=20261023-clarity" />
   </head>
@@ -183,7 +183,19 @@
           <p class="booking-duration"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>15 minuten · online</span></p>
 
         </aside>
-        <div class="booking-email"><h2>Liever eerst een offerte?</h2><p>Mail kort wat je nodig hebt. Lio bekijkt je vraag en neemt contact met je op.</p><a class="primary-button booking-mail-button" data-quote-mail href="mailto:info@bmastudio.be">Mail voor een offerte<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
+        <div class="booking-email">
+          <h2>Geen tijd voor een gesprek?</h2>
+          <p>Laat je naam en nummer achter. Lio neemt zelf contact met je op.</p>
+          <form class="quick-form" data-quick-form novalidate>
+            <label>Je naam<input name="naam" autocomplete="name" required maxlength="80"></label>
+            <label><span>Je zaak <span class="quick-form-optional">(mag leeg)</span></span><input name="zaak" autocomplete="organization" maxlength="120"></label>
+            <label>Gsm of e-mail<input name="contact" autocomplete="tel" required maxlength="120"></label>
+            <input class="quick-form-honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="primary-button" type="submit">Verstuur</button>
+            <p class="quick-form-status" role="status" data-quick-form-status></p>
+          </form>
+          <a class="booking-email-address" data-quote-mail href="mailto:info@bmastudio.be">Liever mailen? info@bmastudio.be</a>
+        </div>
         <section class="booking-calendar" id="kalender" aria-labelledby="calendar-title">
           <div class="booking-calendar-heading"><figure class="booking-john"><img src="/assets/john/john-calendar.png" alt="John wijst naar de kalender" width="600" height="900" fetchpriority="high"></figure><h2 id="calendar-title">Kies een moment dat past.</h2><p>De kalender toont de beschikbare momenten van Lio.</p></div>
           <div class="booking-embed-wrap">
@@ -220,8 +232,8 @@
       </div>
     </footer>
 
-    <script src="./booking.js?v=20261022-booking-blue" defer></script>
-    <script src="./main.js?v=20261028-continuous-tickers"></script>
+    <script src="./booking.js?v=20261129-quickform" defer></script>
+    <script src="./main.js?v=20261129-quickform"></script>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8b7e230825e444a49804b8d6e17e1b79"}'></script><!-- End Cloudflare Web Analytics -->
       <script src="./interactions.js?v=20261102-smooth" defer></script>
       <script src="/theo.js?v=20261117-john5" defer></script>

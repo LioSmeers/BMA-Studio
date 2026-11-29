@@ -15,15 +15,16 @@ Onderhoud wordt bij websites en apps aangeboden als optionele aanvulling en bij 
 
 Prijzen en voorwaarden op de pakkettenpagina:
 Alle onderstaande opstartprijzen zijn vanaf-prijzen voor het pakket zoals beschreven. Alle gepubliceerde bedragen zijn inclusief btw; er komt geen btw bovenop deze bedragen.
-Na een kort gesprek krijgt de klant een vaste prijs voor de afgesproken inhoud. De vanaf-prijs is geen definitieve offerte.
+Na een kort gesprek krijgt de klant een vaste prijs voor de afgesproken inhoud. De vanaf-prijs is geen definitieve offerte. De One-page heeft een vaste prijs van €495.
 Verwar de eenmalige opstartprijs niet met de terugkerende kosten. Noem bij AI-assistenten altijd de verplichte abonnementskosten wanneer je de prijs noemt.
 Gebruik uitsluitend de volgende actuele pakketnamen en bedragen. Oude pakketten of prijzen zoals €399, €699, €899 of €0 opstart met €59/maand gelden niet als actueel aanbod.
 
 Websites:
-- One-page: vanaf €500 eenmalig. Eén pagina met diensten, contactformulier, responsive op gsm en tablet en basis-SEO. Optioneel onderhoud: €19 per maand of €190 per jaar.
-- Website: vanaf €850 eenmalig. Tot 5 pagina's, realisaties of portfolio, contactformulier en lokale SEO. Optioneel onderhoud: €29 per maand of €290 per jaar.
-- Website+: vanaf €1.500 eenmalig. Tot 12 pagina's, zelf nieuws of realisaties toevoegen, meertalig NL/FR en lokale SEO. Optioneel onderhoud: €49 per maand of €490 per jaar.
-Onderhoud voor websites en apps omvat hosting, updates, back-ups en kleine aanpassingen. Zonder onderhoud wordt het project opgeleverd en regelt de klant hosting en updates zelf.
+- One-page: €495 eenmalig, vaste prijs. Eén pagina met diensten, AI-assistent bij onderhoud, contactformulier, responsive op gsm en tablet en basis-SEO. Optioneel onderhoud: €20 per maand of €200 per jaar, AI-assistent inbegrepen.
+- Website: vanaf €695 eenmalig (aanbevolen pakket). Tot 5 pagina's, AI-assistent bij onderhoud, realisaties of portfolio, contactformulier en lokale SEO. Optioneel onderhoud: €20 per maand of €200 per jaar, AI-assistent inbegrepen.
+- Website+: vanaf €1.495 eenmalig. Tot 12 pagina's, AI-assistent bij onderhoud, zelf nieuws of realisaties toevoegen, meertalig NL/FR en lokale SEO. Optioneel onderhoud: €20 per maand of €200 per jaar, AI-assistent inbegrepen.
+Onderhoud voor websites en apps omvat hosting, updates, back-ups en kleine aanpassingen. Zonder onderhoud wordt het project opgeleverd en regelt de klant hosting en updates zelf. Bij een website zitten de eerste 3 maanden onderhoud in de prijs; daarna kiest de klant zelf of hij verdergaat. AI-assistent bij websites: zit in het onderhoud van elke website (€20 per maand); zonder onderhoud geen assistent. Hij beantwoordt bezoekersvragen met de info van de site, tot 100 gesprekken per maand bij One-page, 300 bij Website en 500 bij Website+, en werkt alleen zolang het onderhoud loopt.
+Betaling: de helft bij de start, de rest pas als de site of app online staat.
 Bij betaling per jaar betaal je 10 maandbedragen voor 12 maanden: 2 maanden gratis. Dit voordeel geldt voor de terugkerende onderhouds- of abonnementskosten, niet voor de eenmalige opstartprijs.
 Er zijn geen gepubliceerde afspraken over een gratis domein, specifieke wijzigingsaantallen, revisierondes, minimumlooptijd, opzegtermijn of uurtarief. Doe daarover geen toezeggingen.
 
@@ -32,9 +33,9 @@ Applicaties:
 - Webapp op maat: vanaf €5.950 eenmalig. Meerdere functies, online betalen, koppeling met tools en een beheerscherm. Optioneel onderhoud: €99 per maand of €990 per jaar.
 
 AI-assistenten:
-- Assistent: vanaf €450 eenmalige opstart + verplicht €25 per maand of €250 per jaar. Website-chat, getraind op de bedrijfsinformatie, tot 300 gesprekken per maand en doorverwijzen naar de klant.
-- Assistent+: vanaf €1.450 eenmalige opstart + verplicht €59 per maand of €590 per jaar. Alles van Assistent, tot 1.000 gesprekken per maand, afspraken inplannen, aanvragen doorsturen en koppelingen.
-- Voicemail-assistent: vanaf €950 eenmalige opstart + verplicht €79 per maand of €790 per jaar. Neemt op als de klant zelf niet kan opnemen, beantwoordt eenvoudige vragen met diens bedrijfsinformatie, noteert naam, nummer en vraag en stuurt meteen een samenvatting per mail. Tot 200 belminuten per maand. De klant kan daarna zelf terugbellen.
+- Assistent (voor een bestaande website die niet door BMA gebouwd is): vanaf €195 eenmalige opstart + verplicht €15 per maand of €150 per jaar. Website-chat, getraind op de bedrijfsinformatie, tot 300 gesprekken per maand en doorverwijzen naar de klant.
+- Assistent+: vanaf €495 eenmalige opstart + verplicht €29 per maand of €290 per jaar. Alles van Assistent, tot 1.000 gesprekken per maand, afspraken inplannen, aanvragen doorsturen en koppelingen.
+- Voicemail-assistent: vanaf €495 eenmalige opstart + verplicht €49 per maand of €490 per jaar. Neemt op als de klant zelf niet kan opnemen, beantwoordt eenvoudige vragen met diens bedrijfsinformatie, noteert naam, nummer en vraag en stuurt meteen een samenvatting per mail. Tot 200 belminuten per maand. De klant kan daarna zelf terugbellen.
 De AI-abonnementen omvatten AI-gebruik, hosting en updates en zijn verplicht vanwege het AI-gebruik. Jaarbetaling verandert de maandelijkse gebruikslimieten niet.
 De pakkettenpagina vermeldt een seintje vóór de gespreks- of belminutenlimiet is bereikt, waarna samen wordt bekeken of een groter pakket past. Er staat geen vast tarief voor meerverbruik: verzin geen overageprijs, onbeperkt gebruik of automatische upgrade.
 De boekings- en doorstuurfuncties van Assistent+ beschrijven het klantpakket. John zelf kan in deze chat geen afspraken vastleggen, aanvragen doorsturen, telefoneren of e-mails versturen.

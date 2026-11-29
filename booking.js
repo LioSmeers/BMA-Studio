@@ -93,3 +93,62 @@
     if (!ready) { failed = true; updateLanguage(); }
   }, 20000);
 })();
+
+/* Short lead form: three fields, sent to Lio's inbox through FormSubmit (named in privacy.html). */
+(() => {
+  const form = document.querySelector('[data-quick-form]');
+  if (!form) return;
+  const status = form.querySelector('[data-quick-form-status]');
+  const button = form.querySelector('button[type="submit"]');
+  const en = () => document.documentElement.lang.startsWith('en');
+  const say = (state, nl, english) => {
+    status.dataset.state = state;
+    status.textContent = en() ? english : nl;
+  };
+  // A status in the old language is stale after switching; clear it.
+  window.addEventListener('bma-language-change', () => { status.textContent = ''; delete status.dataset.state; });
+
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (button.disabled) return;
+    const data = Object.fromEntries(new FormData(form));
+    if (data._honey) return; // bots fill the hidden field
+    const name = data.naam.trim();
+    const contact = data.contact.trim();
+    // Accept an email address or a phone number with at least 8 digits.
+    const contactOk = /\S+@\S+\.\S+/.test(contact) || contact.replace(/\D/g, '').length >= 8;
+    form.elements.naam.setAttribute('aria-invalid', String(!name));
+    form.elements.contact.setAttribute('aria-invalid', String(!contactOk));
+    if (!name || !contactOk) {
+      say('error', 'Vul je naam en een geldig gsm-nummer of e-mailadres in.', 'Please enter your name and a valid phone number or email address.');
+      (name ? form.elements.contact : form.elements.naam).focus();
+      return;
+    }
+
+    button.disabled = true;
+    say('busy', 'Versturen…', 'Sending…');
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/info@bmastudio.be', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          _subject: `Nieuwe aanvraag via bmastudio.be: ${name}`,
+          _template: 'table',
+          _captcha: 'false',
+          Naam: name,
+          Zaak: data.zaak.trim() || '-',
+          Contact: contact,
+          Pagina: location.pathname,
+        }),
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || String(result.success) !== 'true') throw new Error(result.message || response.status);
+      form.reset();
+      say('ok', 'Bedankt! Lio neemt zo snel mogelijk contact met je op.', 'Thanks! Lio will get back to you as soon as possible.');
+    } catch {
+      say('error', 'Versturen lukte niet. Mail of bel Lio rechtstreeks via de gegevens hieronder.', 'Sending failed. Please email or call Lio directly using the details below.');
+    } finally {
+      button.disabled = false;
+    }
+  });
+})();

@@ -102,6 +102,17 @@
 .booking-email h2 { font-size: 1.35rem; }
 .booking-email p { max-width: 48ch; }
 .booking-mail-button { gap: .7rem; margin-block: .6rem .5rem; }
+.quick-form { display: grid; gap: .7rem; margin-block: 1rem .6rem; }
+.quick-form label { display: grid; gap: .3rem; color: #213852; font-size: .88rem; font-weight: 650; }
+.quick-form input { width: 100%; min-height: 46px; padding: .6rem .8rem; border: 1px solid #c1d4ed; border-radius: 10px; background: #fff; color: #142c49; font-size: 1rem; }
+.quick-form input[aria-invalid="true"] { border-color: #b3261e; }
+.quick-form-optional { color: #526174; font-weight: 500; }
+.quick-form-honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.quick-form .primary-button { justify-self: start; }
+.quick-form .primary-button:disabled { opacity: .6; cursor: wait; }
+.quick-form-status { min-height: 1.4em; margin: 0; font-size: .9rem; }
+.quick-form-status[data-state="error"] { color: #b3261e; }
+.quick-form-status[data-state="ok"] { color: #1d6b3a; font-weight: 650; }
 .booking-mail-button svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .booking-email-address { display: block; width: fit-content; padding-block: .3rem; color: #315f9a; font-size: .94rem; text-underline-offset: 4px; }
 .booking-calendar { position: relative; grid-column: 2; grid-row: 2; }
