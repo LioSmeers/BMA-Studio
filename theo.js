@@ -1,5 +1,10 @@
 /* Interactive John: open a lightweight, bilingual website helper chat. */
-(() => {
+// John mounts only once the page has loaded and the preloader is gone.
+function whenSiteReady(mount) {
+  const check = () => document.documentElement.classList.contains('is-preloading') ? setTimeout(check, 100) : mount();
+  document.readyState === 'complete' ? check() : window.addEventListener('load', check, { once: true });
+}
+whenSiteReady(() => {
   if (window.self !== window.top || document.querySelector('.theo-companion')) return;
 
   // iOS browsers and Safari require HEVC alpha; Chromium keeps the VP9 alpha source.
@@ -1068,4 +1073,4 @@
       renderChips();
     }
   } catch { /* corrupt storage: start fresh */ }
-})();
+});

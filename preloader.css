@@ -1,7 +1,6 @@
 :root {
-  --pl-bg: #0e0e0e;
-  --pl-logo: #e5483b;
-  --pl-ease: cubic-bezier(0.76, 0, 0.24, 1);
+  --pl-blue: var(--color-accent, #315f9a);
+  --pl-grid: rgba(255, 255, 255, 0.09);
 }
 
 .preloader {
@@ -28,33 +27,37 @@ html.is-preloading .hero-in {
   animation-play-state: paused;
 }
 
+/* Blueprint: a light grid on the brand blue. */
 .preloader-bg {
   position: absolute;
   inset: 0;
-  background: var(--pl-bg);
+  background:
+    linear-gradient(var(--pl-grid) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, var(--pl-grid) 1px, transparent 1px) 0 0 / 32px 32px,
+    var(--pl-blue);
 }
 
 .preloader-logo {
   position: fixed;
   top: 50%;
   left: 50%;
-  width: min(62vw, 520px);
-  aspect-ratio: 833 / 161;
-  background: var(--pl-logo);
-  -webkit-mask: url("/public/logo-bma.svg?v=20261129-wordmark") center / contain no-repeat;
-  mask: url("/public/logo-bma.svg?v=20261129-wordmark") center / contain no-repeat;
+  width: min(62vw, 480px);
+  color: #fff;
   transform: translate(-50%, -50%);
   transform-origin: 0 0;
-  clip-path: inset(0 0 100% 0);
-  will-change: transform, clip-path;
 }
 
-.preloader-count {
-  position: absolute;
-  right: clamp(1rem, 3vw, 2rem);
-  bottom: clamp(1rem, 3vw, 1.5rem);
-  color: var(--pl-logo);
-  font: 500 0.95rem/1 Manrope, system-ui, sans-serif;
-  font-variant-numeric: tabular-nums;
-  opacity: 0.75;
+.preloader-logo svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.preloader-logo path {
+  fill: currentColor;
+  fill-opacity: 0;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-opacity: 0;
 }
