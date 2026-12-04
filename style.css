@@ -2723,6 +2723,8 @@ body[data-page-theme="dark"] .footer .brand-logo-footer {
 
 /* Public services: the selected simultaneous expansion and blue fade. */
 .home-services-section { padding-top: 2.5rem; }
+/* Services flow straight into the portfolio; one section gap is enough between them. */
+@media (min-width: 768px) { .home-services-section { padding-bottom: 1rem; } }
 
 .agency-service-overview { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 2rem 0 0; padding: 0; list-style: none; }
 .agency-service-item { min-width: 0; display: flex; }
