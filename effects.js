@@ -149,7 +149,7 @@
       whenVisible(h2, () => {
         const words = [...visual.querySelectorAll('.heading-word > span')];
         const anims = words.map((w, i) => w.animate([{ transform: 'translateY(105%)' }, { transform: 'none' }], {
-          duration: 750, delay: i * 90, easing: 'cubic-bezier(.16,1,.3,1)', fill: 'backwards',
+          duration: 750, delay: i * 90, easing: 'cubic-bezier(.16,1,.3,1)', fill: 'both', // 'both' keeps words visible until the text swaps back
         }));
         Promise.all(anims.map((a) => a.finished)).then(() => {
           window.removeEventListener('bma-language-change', rebuild);
