@@ -2,7 +2,7 @@
   // Jaarbetaling: 12 maanden dienstverlening voor de prijs van 10 maanden.
   const PACKAGES = {
     Websites: { careLabel: 'Hosting, updates, kleine aanpassingen én je AI-assistent. Zonder onderhoud geen assistent. De eerste 3 maanden zitten in de prijs.', intro: 'Een website die je aanbod, realisaties en contactinformatie helder samenbrengt.', packages: [
-      { name: 'One-page', price: 495, fixed: true, care: 20, lead: 'Eén overzichtelijke pagina voor je aanbod en contact.', items: ['Eén pagina met je diensten', 'AI-assistent bij onderhoud', 'Contactformulier', 'Responsive op gsm en tablet', 'Basis-SEO'] },
+      { name: 'One-page', price: 495, fixed: true, care: 20, lead: 'Eén overzichtelijke pagina voor je aanbod en contact.', items: ['Eén pagina met je diensten', 'AI-assistent bij onderhoud', 'Contactformulier', 'Basis-SEO'] },
       { name: 'Website', price: 695, care: 20, lead: 'Meer ruimte voor elke dienst en je realisaties.', items: ["Tot 5 pagina's", 'AI-assistent bij onderhoud', 'Realisaties of portfolio', 'Contactformulier', 'Lokale SEO'], featured: true },
       { name: 'Website+', price: 1495, care: 20, lead: 'Voor bedrijven met veel diensten of inhoud.', items: ["Tot 12 pagina's", 'AI-assistent bij onderhoud', 'Zelf nieuws of realisaties toevoegen', 'Meertalig (NL/FR)', 'Lokale SEO'] }] },
     Applicaties: { careLabel: 'Hosting, updates & kleine aanpassingen', intro: 'Een webapp die klanten of je team handige functies in de browser geeft.', packages: [
@@ -41,7 +41,7 @@
   const billingDetail = c => state.yearly
     ? `<small class="pk-billing-detail">${eur(yearlyTotal(c))}/jaar · jaarlijks gefactureerd</small>` : '';
   const priceSubtitle = (c, on) => on
-    ? `eenmalig + ${careAmt(c)}/mnd${state.yearly ? ` · ${eur(yearlyTotal(c))}/jaar` : ''} · incl. btw`
+    ? `eenmalig + ${careAmt(c)}/mnd · incl. btw`
     : 'eenmalig · incl. btw';
 
   function moveIndicator(el) {

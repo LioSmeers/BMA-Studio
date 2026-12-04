@@ -87,3 +87,17 @@
   .pk-switch.is-motion-ready::before, .pk-switch button { transition: none; }
 }
 
+
+/* Phones: tab labels stay on one line and all package columns fit without sideways scrolling. */
+.pk-switch button { white-space: nowrap; }
+.pk-faq-layout p a { color: var(--color-accent); font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 640px) {
+  #pk-service { display: flex; width: 100%; }
+  #pk-service button { flex: 1 1 auto; padding: 0 .55rem; font-size: .84rem; }
+  .pk-table { table-layout: fixed; font-size: .8rem; }
+  .pk-table th, .pk-table td { padding: .7rem .25rem; hyphens: auto; }
+  .pk-table th:first-child, .pk-table td:first-child { width: 28%; padding-left: .7rem; }
+  .pk-table thead th { padding: .8rem .35rem; font-size: .84rem; }
+  .pk-table thead small { font-size: .72rem; }
+  .pk-table .pk-billing-detail { font-size: .66rem; }
+}
