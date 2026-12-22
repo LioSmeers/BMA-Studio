@@ -2,6 +2,11 @@
 (() => {
   const container = document.querySelector('#bma-booking-calendar');
   if (!container) return;
+  // The package picked on another page (?pakket=...); only values the form offers are accepted.
+  const select = document.querySelector('[data-quick-form] [name="pakket"]');
+  const requested = new URLSearchParams(location.search).get('pakket');
+  const chosen = [...select.options].find(option => option.value && option.value === requested);
+  if (chosen) select.value = chosen.value;
   const status = document.querySelector('[data-calendar-status]');
   const mail = document.querySelector('[data-quote-mail]');
   const calLink = 'lio-smeers-uisp1o/vrijblijvend-gesprek-met-lio';
@@ -63,7 +68,7 @@
   calendar('inline', {
     elementOrSelector: '#bma-booking-calendar',
     calLink,
-    config: { layout: 'month_view', theme: 'light', useSlotsViewOnSmallScreen: 'true' },
+    config: { layout: 'month_view', theme: 'light', useSlotsViewOnSmallScreen: 'true', ...(chosen && { notes: `Pakket: ${chosen.value}` }) },
   });
   calendar('ui', {
     theme: 'light', layout: 'month_view', hideEventTypeDetails: true,
@@ -94,7 +99,7 @@
   }, 20000);
 })();
 
-/* Short lead form: three fields, sent to Lio's inbox through FormSubmit (named in privacy.html). */
+/* Short lead form: sent to Lio's inbox through FormSubmit (named in privacy.html). */
 (() => {
   const form = document.querySelector('[data-quick-form]');
   if (!form) return;
@@ -137,6 +142,7 @@
           _captcha: 'false',
           Naam: name,
           Zaak: data.zaak.trim() || '-',
+          Pakket: data.pakket || '-',
           Contact: contact,
           Pagina: location.pathname,
         }),

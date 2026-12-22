@@ -104,7 +104,7 @@
 .booking-mail-button { gap: .7rem; margin-block: .6rem .5rem; }
 .quick-form { display: grid; gap: .7rem; margin-block: 1rem .6rem; }
 .quick-form label { display: grid; gap: .3rem; color: #213852; font-size: .88rem; font-weight: 650; }
-.quick-form input { width: 100%; min-height: 46px; padding: .6rem .8rem; border: 1px solid #c1d4ed; border-radius: 10px; background: #fff; color: #142c49; font-size: 1rem; }
+.quick-form input, .quick-form select { width: 100%; min-height: 46px; padding: .6rem .8rem; border: 1px solid #c1d4ed; border-radius: 10px; background: #fff; color: #142c49; font-size: 1rem; }
 .quick-form input[aria-invalid="true"] { border-color: #b3261e; }
 .quick-form-optional { color: #526174; font-weight: 500; }
 .quick-form-honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
