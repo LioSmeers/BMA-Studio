@@ -55,6 +55,7 @@ Portfolio, voorbeelden van geleverd werk zonder bevestigde prestatiecijfers:
 - AGV Smeers: one-page voor voegwerken, gevelrenovatie en verbouwingen, met contactmogelijkheden.
 - Kevin Claes: dakwerken, isolatie en zolderinrichting, met realisaties en offerteaanvragen.
 - Sunplanet Heusden: one-page voor een zonnestudio met zonnebanken, openingsuren en contactmogelijkheden.
+- Wim Bourguignon: website voor tuinontwerp, beplanting en totaalprojecten, met fotogalerij en AI-tuinhulp Spriet.
 
 Contact:
 - E-mail: info@bmastudio.be
@@ -101,6 +102,7 @@ export const JOHN_LINKS = {
   sunplanet: { href: '/project-sunplanet-heusden.html', nl: 'Bekijk Sunplanet', en: 'View Sunplanet' },
   agv: { href: '/project-agv-smeers.html', nl: 'Bekijk AGV Smeers', en: 'View AGV Smeers' },
   kevin: { href: '/project-kevin-claes.html', nl: 'Bekijk Kevin Claes', en: 'View Kevin Claes' },
+  wim: { href: '/project-wim-bourguignon.html', nl: 'Bekijk Wim Bourguignon', en: 'View Wim Bourguignon' },
   email: { href: 'mailto:info@bmastudio.be', nl: 'Mail Lio', en: 'Email Lio' },
   phone: { href: 'tel:+32460973736', nl: 'Bel Lio', en: 'Call Lio' },
 };
